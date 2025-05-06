@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my portfolio web site</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/cd8f5e2a89.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="image.png" style="height: 50px; width: 50px; border-radius: 100px;"> 
+                <ul id="sidemenu">
+                <li><a href="#header"> Home</a></li>
+                <li><a href="#about"> About</a></li>
+                <li><a href="#services"> Services</a></li>
+                <li><a href="#portfolio"> Portfolio</a></li>
+                <li><a href="#contact"> Contact</a></li>
+                <li><a href="#levator pitch">Elevator pitch</a></li>
+                <li><a href="#bio">Bio</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>UI/UX Designer</p>
+                <h1>hi, i'm<span> Yvonne</span> <br> YANKURIJE form<br> Rwanda</h1>
+            </div>
+        </div>
+            </div>
+            <!----------------------about-------------------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="image.png"> 
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me (Bio)</h1>
+                <p>I specialize in creating user-friendly web applications, providing computing  informatics solutions, and leveraging AI technologies to solve real-world challenges.
+
+                    With experience in web development, IT support and digital solutions, I help businesses and individuals optimize their technology infrastructure while enhancing their online presence. My journey has been shaped by my studies in AI and Computer Engineering (AiCE), ALX Foundation, and Front-End Web Development at ALX, along with hands-on experience providing Irembo services and IT solutions.</p>
+                 <div class="tab-titles">
+                    <p class="tab-links active-link"onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links"onclick="opentab('experience')">experience </p>
+                    <p class="tab-links"onclick="opentab('Education')">Education</p>
+                 </div>
+                 <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>designing web/app interface</li>
+                        <li><span>web development</span><br> web development</li>
+                        <li><span>app development</span><br>building apps</li>
+                    </ul>
+                 </div> <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2023-current</span><br>computer technician</li>
+                        <li><span>2022-2023</span><br>  provide online services </li>
+                        <li><span>2021-2022</span><br>commity works and online services</li>
+                    </ul>
+                 </div> <div class="tab-contents" id="Education">
+                    <ul>
+                        <li><span>2019-2021</span><br>complection A level</li>
+                        <li><span>2016-2018</span><br> complection o level</li>
+                        <li><span>2008-2015</span><br>primary schools</li>
+                    </ul> 
+                 </div>
+                </div> 
+        </div>
+        </div>
+</div>
+<!-----------------------services----------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="service-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>web Design</h2>
+                <p>I offer a range of technology-driven services to help individuals, businesses, and organizations enhance their digital presence, IT infrastructure, and efficiency.</p>
+                <a href="#"> learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop"></i>
+                <h2>IU/UX Design</h2>
+                <p>I offer a range of technology-driven services to help individuals, businesses, and organizations enhance their digital presence, IT infrastructure, and efficiency.</p>
+                <a href="#"> learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>App Design</h2>
+                <p>I offer a range of technology-driven services to help individuals, businesses, and organizations enhance their digital presence, IT infrastructure, and efficiency.</p>
+                <a href="#"> learn more</a>
+            </div>
+        </div>
+    </div>
+    <!--------------portfolio------------>
+    <div id="portfolio">
+        <div class="container">
+         <h1 class="sub title">Portfolio</h1>
+         <div class="working-list">
+            <div class="work">
+                <img src="work-1.png" style="border-radius: 10px;">
+                <div class="layer">
+                    <h3>Social Media app</h3>
+                    <p>the app connects you the talented people around the world.you can dowload it from play store</p>
+                     <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div> <div class="work">
+                <img src="work-2.png">
+                <div class="layer">
+                    <h3>Social Media app</h3>
+                    <p>the app connects you the talented people around the world.you can dowload it from play store</p>
+                     <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div> 
+            <div class="work">
+                <img src="work-3.png">
+                <div class="layer">
+                    <h3>Social Media app</h3>
+                    <p>the app connects you the talented people around the world.you can dowload it from play store</p>
+                     <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+         </div>
+          <a href="#" class="btn">See more</a>   
+
+        </div>
+    </div> 
+</div>
+<!----------------------------Elevator pichs------------->
+<div id="Elevator pitch">
+    <h1 class="sub-title">Elevator pitch</h1>
+    <video width="320" height="240" controls>
+        <source src="movie.mp4" type="video/mp4">
+        <source src="movie.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+      </video>
+</div>
+<!----------------contact---------------------->
+     <div id="contact">
+        <div class="container">
+            <div class="row">
+                 <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>yankurijeyvonne7gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>0795677856</p>
+                    <div class="social-icons">
+                        <a href="https:facebook.com"><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href="https://x.com/i/flow/signup"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://web.whatsapp.com/"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/accounts/login/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://linkedin.com/in/iradukunda-patrick-245593295"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf"dwonload class="btn btn2" >Download Cv</a>
+                 </div>
+                 <div class="contact-right">
+                    <form >
+                      <input tye="text" name="Name" placeholder="Your Name" required>
+                      <input type="email" name="email" placeholder="Your email" required>
+                      <textarea name="Message" rows="6" placeholder="Your Message"></textarea>  
+                      <button type="submit" class="btn btn2">submit</button>
+                    </form>
+                 </div> 
+            </div>
+            <div class="copyright">
+                <p>copyright @2025 make by Yvonne</p>
+            </div>
+        </div>
+     </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname){
+            for( tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for( tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab"); 
+        }
+    </script>
+    <script>
+        var sidemenu= document.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right=" -200";
+        }
+    </script>
+</body>
+</html>
